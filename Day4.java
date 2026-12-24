@@ -129,7 +129,6 @@ public class Day4 {
 
         // TODO: Create a linked list and find its middle element.
         System.out.println(midInLL(ll));
-
     }
 
 }
