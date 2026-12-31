@@ -117,6 +117,5 @@ public class Day11 {
         // Output: "", "a", "b", "c", "ab", "ac", "bc", "abc"
         String str2 = "abc";
         subset(str2, 0, new StringBuilder(""));
-
     }
 }
