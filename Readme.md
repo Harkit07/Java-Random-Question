@@ -1,9 +1,10 @@
 # Java Daily DSA Practice
 
-This repository is for solving a random Data Structures and Algorithms (DSA) question every day using Java.
+This repository is for practicing Data Structures and Algorithms (DSA) in Java by solving five random DSA questions every day.
 
 ## Goal
-- Practice Java programming daily
+- Practice Java programming with five DSA questions daily
+- Solve five random DSA problems each day
 - Strengthen problem-solving skills
 - Build confidence in DSA concepts
 - Improve coding speed and clarity
@@ -13,12 +14,12 @@ This repository is for solving a random Data Structures and Algorithms (DSA) que
 - Add new files like `Day2.java`, `Day3.java`, etc. for each daily challenge
 
 ## Daily Routine
-1. Pick a random DSA problem
-2. Understand the problem statement
-3. Write the algorithm
-4. Implement it in Java
-5. Test with sample inputs
-6. Optimize if needed
+1. Pick five random DSA problems
+2. Understand each problem statement
+3. Write an algorithm for each problem
+4. Implement all five solutions in Java
+5. Test them with sample inputs
+6. Optimize the solutions when needed
 
 ## Java Run Command
 ```bash
@@ -56,4 +57,4 @@ public class Day1 {
 ## Example Daily Question
 > Given an array of integers, find the maximum element.
 
-This repository is meant to help you learn and improve one problem at a time.
+This repository is meant to help you learn and improve by solving five random DSA problems every day.
